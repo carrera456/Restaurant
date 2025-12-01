@@ -1,0 +1,173 @@
+/*-------------------------------------------------- normalitzem css --------------------------------------------------*/
+@import "modern-normalize.css";
+root {
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, figure, p, ol, ul {
+  margin: 0;
+}
+
+ol[role="list"], ul[role="list"] {
+  list-style: none;
+  padding-inline: 0;
+}
+
+h1, h2, h3, h4, h5 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+/*-------------------------------------------------- importem fonts --------------------------------------------------*/
+@font-face {
+    font-family: 'bodyFont';
+    src: url('fonts/roboto.woff2') format('woff2');
+/*     font-weight: bold; */
+/*     font-style: normal; */
+/*     font-display: swap; */
+}
+
+@font-face {
+    font-family: 'titleFont';
+    src: url('fonts/Birthstone-Regular.woff2') format('woff2');
+/*     font-weight: bold; */
+/*     font-style: normal; */
+/*     font-display: swap; */
+}
+
+
+/*-------------------------------------------------- disseny de la pàgina --------------------------------------------------*/
+
+body{
+    background-color: black;
+    font-family: bodyFont;
+    color: white;
+    width: 1150px;
+    margin: 0 auto;
+
+}
+
+
+
+.title{
+    font-family: titleFont;
+    font-size: 10em;
+    text-align: center;
+    padding-top:20px;
+}
+
+.title2{
+    font-size:2em;
+    text-align: center;
+    font-style: italic;
+    padding-bottom: 20px;
+    padding-top: 20px;
+ 
+}
+
+.slidesWrapper{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.4em;
+    background-color: white;
+    color: black;
+    margin-bottom:20px;
+		   
+}
+
+nav{
+   display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    gap: 50px;
+    padding-bottom: 20px;
+    background-color: black;
+    color: white;
+    padding-top:20px
+
+}
+
+
+.navButton{
+    background-color: black;
+    color: white;
+    font-size: 1.2em;
+    border: 2px solid white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.navButton:hover{
+    color:black;
+    background-color: white;
+}
+
+
+
+footer{
+    padding: 20px;
+    font-size: 1.2em;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    border: white solid 2px;
+    display: grid;
+    grid-template-columns: 300px 200px 1fr;
+}
+
+#footerColumn1{
+    align-self:center;
+    justify-self: center;    
+}
+#footerName{
+    font-family: titleFont;
+    font-size: 3em;
+    color:indianred;
+
+}
+.footerDirection{
+    font-style: italic;
+}
+
+#footerColumn3{
+    align-self:center;
+    justify-self: right;    
+}
+
+.footerPhone{
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1.3em;
+    
+}
+
+.menuEntry{
+    font-size: 1.3em;
+    padding-left: 50px;
+    padding-top: 10px;
+}
+
+#menu{
+    padding-bottom: 20px;
+    background-image: url(img/menu.jpg);
+    color:black;
+}
+
+.aboutDirection{
+    text-align: center;
+    font-size:1.5em;
+    color: indianred;
+    font-weight: bold;
+    
+}
+
+
